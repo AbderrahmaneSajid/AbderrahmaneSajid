@@ -5,7 +5,7 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Software Engineering Student  
+- 🎓 Software Engineer @Oracle
 - 💻 Passionate about building modern web applications and exploring new technologies.  
 
 ---
