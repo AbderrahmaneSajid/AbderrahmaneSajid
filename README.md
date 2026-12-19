@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abderrahmane Sajid</h1>
-<h3 align="center">An aspiring software engineer, passionate about creating impactful and efficient solutions.</h3>
+<h3 align="center">A software engineer, passionate about creating impactful and efficient solutions.</h3>
 
 ---
 
